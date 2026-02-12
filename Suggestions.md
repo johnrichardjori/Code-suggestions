@@ -12,6 +12,8 @@
 - Redux is not implemented
 - Anchor tags used in Footer
 - App.jsx populated with routes
+- calendly logo is not taking back to the home page
+- password visible option is not implemented
 
 ## Back-end
 
