@@ -14,6 +14,8 @@
 - App.jsx populated with routes
 - calendly logo is not taking back to the home page
 - password visible option is not implemented
+- cancel meeting should strike through but it deletes the meeting
 
 ## Back-end
 
+- soft delete is not implemented
